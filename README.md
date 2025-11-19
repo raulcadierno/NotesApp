@@ -58,7 +58,7 @@ Accede a la API:
 Swagger UI: ```http://localhost:8080/swagger-ui/index.html```
 
 Endpoints REST:
-```
+
 | Método | URL         | Descripción                   |
 |:------:|:-----------|:-------------------------------|
 | GET    | /notes      | Listar todas las notas        |
@@ -66,7 +66,7 @@ Endpoints REST:
 | POST   | /notes      | Crear una nueva nota          |
 | PUT    | /notes/{id} | Actualizar una nota existente |
 | DELETE | /notes/{id} | Eliminar nota por ID          |
-```
+
 
 Ejemplo para crear una nota:
  ```jsonpath
