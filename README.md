@@ -58,7 +58,7 @@ Accede a la API:
 Swagger UI: ```http://localhost:8080/swagger-ui/index.html```
 
 Endpoints REST:
- ```
+```
 | Método | URL         | Descripción                   |
 |:------:|:-----------|:-------------------------------|
 | GET    | /notes      | Listar todas las notas        |
@@ -86,7 +86,7 @@ Respuesta esperada:
   "lastModified": "2025-11-19T18:26:20.574"
 }
 ```
-
+---
 ## 🧪 Testing
 
 Tests unitarios con JUnit 5 y Mockito
@@ -97,7 +97,7 @@ Ejecutar tests:
 ```bash
 mvn test
 ```
-
+---
 ## 📌 Contribuciones
 
 Si quieres contribuir:
@@ -116,7 +116,7 @@ Si quieres contribuir:
   git push origin feature/nueva-funcionalidad
 ```
 - Crea un Pull Request
-
+---
 ## 📄 Licencia
 
 Este proyecto está bajo la licencia MIT.
